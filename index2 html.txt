@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Paws Pet Shop | Glassmorphism</title>
+    <style>
+        /* Modern reset and font */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            /* Gradient background that pairs well with glass */
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Animated background elements to create depth behind the glass */
+        .bg-blob {
+            position: fixed;
+            width: 500px;
+            height: 500px;
+            border-radius: 50%;
+            filter: blur(80px);
+            z-index: -1;
+            opacity: 0.5;
+            animation: move 20s infinite alternate;
+        }
+
+        .blob-1 { background: #ff9800; top: -10%; left: -10%; }
+        .blob-2 { background: #4CAF50; bottom: -10%; right: -10%; animation-delay: -5s; }
+        .blob-3 { background: #2196F3; top: 40%; left: 30%; width: 300px; height: 300px; animation-delay: -10s; }
+
+        @keyframes move {
+            from { transform: translate(0, 0) scale(1); }
+            to { transform: translate(100px, 100px) scale(1.2); }
+        }
+
+        /* Glassmorphism utility class */
+        .glass {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+        }
+
+        header {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            background: linear-gradient(to right, #ff9800, #ffc107);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+
+        /* Nav Glass Styling */
+        nav {
+            margin: 0 auto;
+            border-radius: 50px;
+            padding: 5px;
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+            max-width: fit-content;
+        }
+
+        nav a {
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            font-weight: 500;
+            border-radius: 40px;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-2px);
+        }
+
+        /* Main Content Container */
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 40px;
+            border-radius: 30px;
+            text-align: center;
+        }
+
+        .welcome-message {
+            font-size: 1.4em;
+            margin-bottom: 40px;
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 1.6;
+        }
+
+        /* Pet Images Section */
+        .pet-images {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+
+        .pet-card {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .pet-card:hover {
+            transform: scale(1.05);
+        }
+
+        .pet-card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .pet-card-info {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(8px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Services Section */
+        .services h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: #4CAF50;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .service-item {
+            padding: 25px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .service-item:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: rgba(76, 175, 80, 0.5);
+        }
+
+        .service-emoji {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: auto;
+            padding: 30px;
+            text-align: center;
+            background: rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(10px);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 2rem; }
+            main { margin: 20px; padding: 25px; }
+            nav { flex-wrap: wrap; border-radius: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Animated background blobs -->
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+    <div class="bg-blob blob-3"></div>
+
+    <header>
+        <h1>Happy Paws</h1>
+        <nav class="glass">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Pets</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <main class="glass">
+        <p class="welcome-message">Where your new best friend is waiting for you. Discover a world of love, care, and wagging tails.</p>
+
+        <div class="pet-images">
+            <div class="pet-card glass">
+                <img src="images/pet.jpg" alt="A happy dog" onerror="this.src='https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=400&q=80'">
+                <div class="pet-card-info">
+                    <strong>Meet Buddy</strong>
+                </div>
+            </div>
+            <div class="pet-card glass">
+                <img src="images/parrot.jpg" alt="A cute parrot" onerror="this.src='https://images.unsplash.com/photo-1552728089-57bdde30eba3?auto=format&fit=crop&w=400&q=80'">
+                <div class="pet-card-info">
+                    <strong>Meet Rio</strong>
+                </div>
+            </div>
+        </div>
+
+        <div class="services">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <div class="service-item glass">
+                    <span class="service-emoji">🛁</span>
+                    <p>Grooming</p>
+                </div>
+                <div class="service-item glass">
+                    <span class="service-emoji">🥩</span>
+                    <p>Premium Food</p>
+                </div>
+                <div class="service-item glass">
+                    <span class="service-emoji">🩺</span>
+                    <p>Vet Care</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Happy Paws Pet Shop • Designed with Glassmorphism</p>
+    </footer>
+
+</body>
+</html>

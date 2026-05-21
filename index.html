@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Shop Home</title>
+    <style>
+        /* Basic, beginner-friendly CSS to style the page */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff9e6; /* Soft, warm background color */
+            color: #333333;
+            margin: 0;
+            padding: 0;
+            text-align: center; /* Centers all text by default */
+        }
+
+        /* Header Styling */
+        header {
+            background-color: #ff9800; /* Bright orange */
+            color: white;
+            padding: 30px 10px;a
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        /* Navigation Bar Styling */
+        nav {
+            background-color: #4CAF50; /* Friendly green */
+        }
+
+        nav a {
+            display: inline-block;
+            color: white;
+            padding: 15px 20px;
+            text-decoration: none; /* Removes the underline from links */
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            background-color: #388E3C; /* Darker green when hovering over links */
+        }
+
+        /* Main Content Container */
+        main {
+            max-width: 800px;
+            margin: 30px auto; /* Centers the main block on the screen */
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px; /* Rounded corners */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Soft shadow */
+        }
+
+        .welcome-message {
+            font-size: 1.3em;
+            color: #ff9800;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+
+        /* Image Gallery Styling */
+        .pet-images {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 30px;
+            flex-wrap: wrap; /* Allows images to stack on small screens */
+        }
+
+        .pet-images img {
+            width: 250px;
+            height: 250px;
+            object-fit: cover; /* Ensures images aren't squished */
+            border-radius: 15px; /* Rounded images */
+            border: 4px solid #ff9800;
+        }
+
+        /* Services Section Styling */
+        h2 {
+            color: #4CAF50;
+        }
+
+        .services ul {
+            list-style-type: none; /* Removes default bullet points */
+            padding: 0;
+        }
+
+        .services li {
+            background-color: #e8f5e9; /* Very light green */
+            margin: 10px auto;
+            padding: 15px;
+            border-radius: 8px;
+            width: 80%;
+            max-width: 400px;
+            font-weight: bold;
+            color: #2e7d32;
+        }
+
+        /* Footer Styling */
+        footer {
+            background-color: #333333; /* Dark gray */
+            color: white;
+            padding: 15px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header with Shop Name -->
+    <header>
+        <h1>Happy Paws Pet Shop</h1>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="pets.html">Pets</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Welcome Message -->
+        <p class="welcome-message">Welcome to Happy Paws Pet Shop – your best place for lovely pets!</p>
+
+        <!-- Pet Images Section -->
+        <div class="pet-images">
+            <!-- 
+                Using the requested local file paths. 
+                The 'onerror' attribute is a neat trick that loads an online placeholder 
+                if you don't actually have the local "images/dog.jpg" folder yet!
+            -->
+            <img src="images/pet.jpg" alt="A happy dog" onerror="this.src='https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=300&q=80'">
+            <img src="images/parrot.jpg" alt="A cute cat" onerror="this.src='https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=300&q=80'">
+        </div>
+
+        <!-- Services Section -->
+        <div class="services">
+            <h2>Our Services</h2>
+            <ul>
+                <li>🛁 Pet Grooming</li>
+                <li>🥩 Premium Pet Food</li>
+                <li>🩺 Veterinary Care</li>
+            </ul>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Happy Paws Pet Shop</p>
+    </footer>
+
+</body>
+</html>

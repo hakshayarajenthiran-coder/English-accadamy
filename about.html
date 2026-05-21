@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <style>
+        /* Keeping the exact same style as index.html for consistency */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff9e6; /* Soft, warm background */
+            color: #333333;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #ff9800; /* Bright orange */
+            color: white;
+            padding: 30px 10px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        nav {
+            background-color: #4CAF50; /* Friendly green */
+        }
+
+        nav a {
+            display: inline-block;
+            color: white;
+            padding: 15px 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            background-color: #388E3C;
+        }
+
+        /* Highlight the current page in the navigation */
+        nav a.active {
+            background-color: #2e7d32; 
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 30px 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #ff9800;
+            margin-bottom: 20px;
+            font-size: 2em;
+        }
+
+        h3 {
+            color: #4CAF50;
+            margin-top: 30px;
+            font-size: 1.5em;
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 1.1em;
+            color: #555555;
+            padding: 0 20px;
+        }
+
+        .mission-box {
+            background-color: #e8f5e9;
+            border-left: 5px solid #4CAF50;
+            padding: 15px;
+            margin: 20px auto;
+            width: 80%;
+            border-radius: 5px;
+            font-weight: bold;
+            color: #2e7d32;
+        }
+
+        .shop-image {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 10px;
+            margin-top: 20px;
+            border: 4px solid #ff9800;
+        }
+
+        footer {
+            background-color: #333333;
+            color: white;
+            padding: 15px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Happy Paws Pet Shop</h1>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="pets.html">Pets</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <h2>About Our Pet Shop</h2>
+        
+        <p>
+            Welcome to Happy Paws! We are a passionate, family-owned business that absolutely loves animals. 
+            We started our shop with a simple goal: to help people find their perfect furry, feathery, or scaly friends 
+            and to make sure every pet goes to a loving, happy home.
+        </p>
+
+        <!-- Mission Section -->
+        <h3>Our Mission</h3>
+        <div class="mission-box">
+            "We care for animals and provide healthy pets."
+        </div>
+
+        <!-- Shop Image -->
+        <!-- Using the onerror trick to show a placeholder if the local image isn't available yet -->
+        <img class="shop-image" src="images/shop.jpg" alt="Inside our pet shop" onerror="this.src='https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=800&q=80'">
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Happy Paws Pet Shop</p>
+    </footer>
+
+</body>
+</html>
